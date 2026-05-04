@@ -1,0 +1,17 @@
+D:\Programming\Network Programming\CityManagerClient\bin\Debug\net9.0\CityManagerClient.exe
+D:\Programming\Network Programming\CityManagerClient\bin\Debug\net9.0\CityManagerClient.deps.json
+D:\Programming\Network Programming\CityManagerClient\bin\Debug\net9.0\CityManagerClient.runtimeconfig.json
+D:\Programming\Network Programming\CityManagerClient\bin\Debug\net9.0\CityManagerClient.dll
+D:\Programming\Network Programming\CityManagerClient\bin\Debug\net9.0\CityManagerClient.pdb
+D:\Programming\Network Programming\CityManagerClient\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityManagerClient.csproj.AssemblyReference.cache
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityManagerClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityManagerClient.AssemblyInfoInputs.cache
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityManagerClient.AssemblyInfo.cs
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityManagerClient.csproj.CoreCompileInputs.cache
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityMana.2DA396B4.Up2Date
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityManagerClient.dll
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\refint\CityManagerClient.dll
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityManagerClient.pdb
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\CityManagerClient.genruntimeconfig.cache
+D:\Programming\Network Programming\CityManagerClient\obj\Debug\net9.0\ref\CityManagerClient.dll
